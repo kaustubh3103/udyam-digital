@@ -2,6 +2,7 @@
 
 **From 17 days and 3 visits to 10 minutes and zero paperwork: by tapping, in your language.**
 Live Link: https://claude.ai/artifact/VaRpyDYHMyfuERiz7Gi66N#app
+
 A phone-first onboarding journey for small businesses (YTL Hackathon 2026, Enterprise Track A, *Project Udyam Digital*). A shop owner picks a bundle, gets one transparent monthly price, completes KYC mostly by lookup, books installation, and tracks the order without calling anyone.
 
 ## Team JIO
